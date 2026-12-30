@@ -4,7 +4,7 @@
 
 Two plates with the same charge push each other away. With ions of charge +2 or +3 between them, they can pull together. This is a page to find out why, in the browser. It is called **Charge Explorer** and is about electrostatics in soft matter. The models are solved in C++, compiled to WebAssembly.
 
-The address will be <https://sknepneklab.github.io/WebCharge/>. **It is not online yet.** Until then, [run it on your own computer](#running-the-page-on-your-own-computer).
+**Open the page: <https://sknepneklab.github.io/WebCharge/>**
 
 ## What is special about it
 
